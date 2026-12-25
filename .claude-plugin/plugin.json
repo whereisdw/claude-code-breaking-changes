@@ -1,0 +1,11 @@
+{
+  "name": "breaking-changes-check",
+  "version": "1.0.0",
+  "description": "Check Claude Code breaking changes, removals, and changed defaults since your installed version.",
+  "author": {
+    "name": "The Late Edition"
+  },
+  "homepage": "https://lidnight.app/en/intel/claude-code.html",
+  "repository": "https://github.com/whereisdw/claude-code-breaking-changes",
+  "license": "MIT"
+}

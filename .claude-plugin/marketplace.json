@@ -1,0 +1,14 @@
+{
+  "name": "late-edition",
+  "description": "Claude Code breaking-change and release-note tools from The Late Edition.",
+  "owner": {
+    "name": "The Late Edition"
+  },
+  "plugins": [
+    {
+      "name": "breaking-changes-check",
+      "source": "./",
+      "description": "Check Claude Code breaking changes, removals, and changed defaults since your installed version."
+    }
+  ]
+}

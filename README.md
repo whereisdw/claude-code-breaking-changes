@@ -6,9 +6,28 @@ Latest release: [2.1.358](https://github.com/anthropics/claude-code/releases/tag
 
 No listed changes in 2.1.358, 2.1.357, 2.1.356, 2.1.355.
 
-[See everything since your version](https://lidnight.app/en/intel/claude-code.html?from=2.1.353&utm_source=github&utm_medium=readme)
+[See changes since 2.1.353](https://lidnight.app/en/intel/claude-code.html?from=2.1.353&utm_source=github&utm_medium=readme)
 
-Machine-readable data: [changes.json](./changes.json)
+Machine-readable data: [changes.json](./changes.json), [latest.json](./latest.json)
+
+## Check your own version
+
+Install as a Claude Code plugin:
+
+```sh
+claude plugin marketplace add whereisdw/claude-code-breaking-changes
+claude plugin install breaking-changes-check@late-edition
+```
+
+Or install the skill directly:
+
+```sh
+npx skills add whereisdw/claude-code-breaking-changes
+```
+
+Run `/breaking-changes-check:breaking-changes-check` (or `/breaking-changes-check` if installed with `npx skills`). Already updated? Add the version you came from: `/breaking-changes-check:breaking-changes-check 2.1.353`.
+
+The skill checks your installed Claude Code version against `latest.json` and `changes.json`, highlights entries matching your settings keys or environment variable names, and links to the official release notes. It is told to read only the names of settings and environment variables, not their values, and not to change files or upgrade Claude Code.
 
 ## Breaking changes, last 90 days (24)
 

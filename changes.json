@@ -985,19 +985,5 @@
     "kind": "change",
     "text": "[Cloud sessions] Changed `MCP_DISCOVERY_CACHE=1`, when set in your cloud environment's variables rather than a settings file, to reuse your connectors' tool lists after a session restart; other MCP servers are no longer cached and connect at startup",
     "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.285"
-  },
-  {
-    "version": "2.1.284",
-    "date": "2026-09-28",
-    "kind": "default",
-    "text": "Added Claude Sonnet 5.5 (`claude-sonnet-5-5`), now the default Sonnet model on the Anthropic API — 1M context, $2/$10 per Mtok with $0.20/Mtok cache reads",
-    "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.284"
-  },
-  {
-    "version": "2.1.284",
-    "date": "2026-09-28",
-    "kind": "change",
-    "text": "Changed Ultracode into its own toggle in `/effort` (Tab, or `/effort ultracode [on|off]`): it no longer forces xhigh effort and stays on at any effort level",
-    "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.284"
   }
 ]

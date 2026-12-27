@@ -58,7 +58,7 @@ The skill checks your installed Claude Code version against `latest.json` and `c
 | [2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339) | 2026-12-07 | Self-hosted runner: Changed (breaking) `--trust-workspace false`: before you update, put the allow rules, folders (full paths), sandbox hosts and model that sessions need in the host's `settings.json` |
 | [2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339) | 2026-12-07 | Self-hosted runner: Changed (breaking) how config mounted read-only from a Kubernetes ConfigMap or Secret is read: review its settings, rules, hooks and `env` before you update |
 
-## Changed defaults, removals and other behavior changes, last 90 days (119)
+## Changed defaults, removals and other behavior changes, last 90 days (117)
 
 | Version | Date | Kind | Official note |
 | --- | --- | --- | --- |
@@ -179,8 +179,6 @@ The skill checks your installed Claude Code version against `latest.json` and `c
 | [2.1.285](https://github.com/anthropics/claude-code/releases/tag/v2.1.285) | 2026-09-29 | Change | Changed `/claude-api` so it can no longer be run from Remote Control clients |
 | [2.1.285](https://github.com/anthropics/claude-code/releases/tag/v2.1.285) | 2026-09-29 | Default | Changed `/config chrome=true` to direct you to the /config panel instead of enabling Claude in Chrome by default; `/config chrome=false` still turns it off when it was on |
 | [2.1.285](https://github.com/anthropics/claude-code/releases/tag/v2.1.285) | 2026-09-29 | Change | [Cloud sessions] Changed `MCP_DISCOVERY_CACHE=1`, when set in your cloud environment's variables rather than a settings file, to reuse your connectors' tool lists after a session restart; other MCP servers are no longer cached and connect at startup |
-| [2.1.284](https://github.com/anthropics/claude-code/releases/tag/v2.1.284) | 2026-09-28 | Default | Added Claude Sonnet 5.5 (`claude-sonnet-5-5`), now the default Sonnet model on the Anthropic API — 1M context, $2/$10 per Mtok with $0.20/Mtok cache reads |
-| [2.1.284](https://github.com/anthropics/claude-code/releases/tag/v2.1.284) | 2026-09-28 | Change | Changed Ultracode into its own toggle in `/effort` (Tab, or `/effort ultracode [on\|off]`): it no longer forces xhigh effort and stays on at any effort level |
 
 ---
 

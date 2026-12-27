@@ -1,6 +1,6 @@
 {
   "name": "breaking-changes-check",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Check Claude Code breaking changes, removals, and changed defaults since your installed version.",
   "author": {
     "name": "The Late Edition"

@@ -1,7 +1,7 @@
 ---
 name: breaking-changes-check
 description: Use before upgrading Claude Code or when something behaves differently after an upgrade. Checks official breaking changes, removals, and changed defaults since your version.
-version: "1.0.0"
+version: "1.0.1"
 author: "The Late Edition"
 license: "MIT"
 category: "development"
@@ -29,23 +29,25 @@ Check what changed in Claude Code between the user's starting version and the la
    - Filter with an available tool (`python3`, `node`, or `jq`); if none is available, read `changes.json` directly.
 
 4. Check local configuration scope:
-   - Get setting key names and environment variable names only by running this command (without asking):
+   - Before running this command with the `changes.json` path from step 1, starting version, and `latest`, tell the user in one line that it checks only matching key names in `.claude/settings.json`, `.claude/settings.local.json`, `~/.claude/settings.json`, and environment variable names (never values), and ask permission. If they decline, skip this step and mark applicability as `couldn't tell`:
 ```sh
-python3 -I - <<'EOF'
-import json, os, pathlib
+python3 -I - <changes.json> <starting-version> <latest> <<'EOF'
+import json, os, pathlib, re, sys
+ver = lambda s: tuple(int(x) for x in re.findall(r"\d+", s))
+lo, hi, pre_ok = ver(sys.argv[2]), ver(sys.argv[3]), ("env", "permissions", "sandbox")
+rows = json.loads(pathlib.Path(sys.argv[1]).read_text(encoding="utf-8"))
+code = "\n".join(re.findall(r"`([^`]+)`", "\n".join(r.get("text", "") for r in rows if lo < ver(r.get("version", "")) <= hi)))
 def walk(d, pre=""):
     for k, v in d.items():
-        print(pre + k)
-        if isinstance(v, dict) and k in ("env", "permissions", "sandbox"):
-            walk(v, pre + k + ".")
+        yield pre + k
+        if isinstance(v, dict) and k in pre_ok: yield from walk(v, pre + k + ".")
+hit = lambda n: any(re.search(r"(?:^|[^\w./-])" + re.escape(w) + r"(?:$|[^\w.-]|\.(?:$|[^\w-]))", code) for w in ([n] + ([n.rsplit(".", 1)[1]] if "." in n and n.split(".", 1)[0] in pre_ok else [])))
 for p in [".claude/settings.json", ".claude/settings.local.json", "~/.claude/settings.json"]:
     print("#", p)
-    try:
-        walk(json.loads(pathlib.Path(p).expanduser().read_text(encoding="utf-8")))
-    except Exception:
-        print("(not read)")
-print("# environment")
-print("\n".join(sorted(os.environ)))
+    try: ks = [k for k in walk(json.loads(pathlib.Path(p).expanduser().read_text(encoding="utf-8"))) if hit(k)]
+    except Exception: print("(not read)")
+    else: print("\n".join(ks) or "no matching names")
+print("# environment\n" + ("\n".join(k for k in sorted(os.environ) if hit(k)) or "no matching names"))
 EOF
 ```
    - Never open these files or print the environment any other way.

@@ -27,7 +27,7 @@ npx skills add whereisdw/claude-code-breaking-changes
 
 Run `/breaking-changes-check:breaking-changes-check` (or `/breaking-changes-check` if installed with `npx skills`). Already updated? Add the version you came from: `/breaking-changes-check:breaking-changes-check 2.1.353`.
 
-The skill checks your installed Claude Code version against `latest.json` and `changes.json`, highlights entries matching your settings keys or environment variable names, and links to the official release notes. It is told to read only the names of settings and environment variables, not their values, and not to change files or upgrade Claude Code.
+The skill checks your installed Claude Code version against `latest.json` and `changes.json`, highlights entries matching your settings or environment, and links to the official release notes. It is told to ask before checking local config, print only setting key and environment variable names that appear in the selected changes (never other names or values), and not to change files or upgrade Claude Code.
 
 ## Breaking changes, last 90 days (24)
 

@@ -1,6 +1,11 @@
 ---
 name: breaking-changes-check
 description: Use before upgrading Claude Code or when something behaves differently after an upgrade. Checks official breaking changes, removals, and changed defaults since your version.
+version: "1.0.0"
+author: "The Late Edition"
+license: "MIT"
+category: "development"
+tags: ["claude-code", "breaking-changes", "release-notes", "upgrade"]
 ---
 
 Check what changed in Claude Code between the user's starting version and the latest release.

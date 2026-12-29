@@ -936,12 +936,5 @@
     "kind": "default",
     "text": "[VSCode] Changed the Claude in Chrome \"Enabled by default\" switch to also connect the editor's own sessions, which still ask before browser actions",
     "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.287"
-  },
-  {
-    "version": "2.1.286",
-    "date": "2026-09-30",
-    "kind": "change",
-    "text": "Changed the theme picker to a scrolling list that fits your terminal instead of pushing the preview off screen; number keys no longer pick a theme",
-    "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.286"
   }
 ]

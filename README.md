@@ -58,7 +58,7 @@ The skill checks your installed Claude Code version against `latest.json` and `c
 | [2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339) | 2026-12-07 | Self-hosted runner: Changed (breaking) `--trust-workspace false`: before you update, put the allow rules, folders (full paths), sandbox hosts and model that sessions need in the host's `settings.json` |
 | [2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339) | 2026-12-07 | Self-hosted runner: Changed (breaking) how config mounted read-only from a Kubernetes ConfigMap or Secret is read: review its settings, rules, hooks and `env` before you update |
 
-## Changed defaults, removals and other behavior changes, last 90 days (117)
+## Changed defaults, removals and other behavior changes, last 90 days (111)
 
 | Version | Date | Kind | Official note |
 | --- | --- | --- | --- |
@@ -173,12 +173,6 @@ The skill checks your installed Claude Code version against `latest.json` and `c
 | [2.1.287](https://github.com/anthropics/claude-code/releases/tag/v2.1.287) | 2026-10-01 | Change | Changed waiting permission prompts to show oldest first, so a new prompt no longer covers the one you're reading (prompts with a countdown still open on top) |
 | [2.1.287](https://github.com/anthropics/claude-code/releases/tag/v2.1.287) | 2026-10-01 | Default | [VSCode] Changed the Claude in Chrome "Enabled by default" switch to also connect the editor's own sessions, which still ask before browser actions |
 | [2.1.286](https://github.com/anthropics/claude-code/releases/tag/v2.1.286) | 2026-09-30 | Change | Changed the theme picker to a scrolling list that fits your terminal instead of pushing the preview off screen; number keys no longer pick a theme |
-| [2.1.285](https://github.com/anthropics/claude-code/releases/tag/v2.1.285) | 2026-09-29 | Change | Changed /memory so that Auto-memory can no longer be turned on from a background session or from a session one of Claude Code's own tools started; turning it off there still works |
-| [2.1.285](https://github.com/anthropics/claude-code/releases/tag/v2.1.285) | 2026-09-29 | Change | Changed the MCP server name `widgets` to be reserved in cloud sessions and on self-hosted runners: your own server under it, or a close spelling such as `widgets_`, no longer loads, so rename it |
-| [2.1.285](https://github.com/anthropics/claude-code/releases/tag/v2.1.285) | 2026-09-29 | Change | Windows: Changed project and local settings `env` to no longer set `ALLUSERSPROFILE`, `SystemDrive`, or the `CommonProgramFiles` variables; set them in user or managed settings instead |
-| [2.1.285](https://github.com/anthropics/claude-code/releases/tag/v2.1.285) | 2026-09-29 | Change | Changed `/claude-api` so it can no longer be run from Remote Control clients |
-| [2.1.285](https://github.com/anthropics/claude-code/releases/tag/v2.1.285) | 2026-09-29 | Default | Changed `/config chrome=true` to direct you to the /config panel instead of enabling Claude in Chrome by default; `/config chrome=false` still turns it off when it was on |
-| [2.1.285](https://github.com/anthropics/claude-code/releases/tag/v2.1.285) | 2026-09-29 | Change | [Cloud sessions] Changed `MCP_DISCOVERY_CACHE=1`, when set in your cloud environment's variables rather than a settings file, to reuse your connectors' tool lists after a session restart; other MCP servers are no longer cached and connect at startup |
 
 ---
 

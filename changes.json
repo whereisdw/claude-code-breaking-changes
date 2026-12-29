@@ -943,47 +943,5 @@
     "kind": "change",
     "text": "Changed the theme picker to a scrolling list that fits your terminal instead of pushing the preview off screen; number keys no longer pick a theme",
     "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.286"
-  },
-  {
-    "version": "2.1.285",
-    "date": "2026-09-29",
-    "kind": "change",
-    "text": "Changed /memory so that Auto-memory can no longer be turned on from a background session or from a session one of Claude Code's own tools started; turning it off there still works",
-    "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.285"
-  },
-  {
-    "version": "2.1.285",
-    "date": "2026-09-29",
-    "kind": "change",
-    "text": "Changed the MCP server name `widgets` to be reserved in cloud sessions and on self-hosted runners: your own server under it, or a close spelling such as `widgets_`, no longer loads, so rename it",
-    "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.285"
-  },
-  {
-    "version": "2.1.285",
-    "date": "2026-09-29",
-    "kind": "change",
-    "text": "Windows: Changed project and local settings `env` to no longer set `ALLUSERSPROFILE`, `SystemDrive`, or the `CommonProgramFiles` variables; set them in user or managed settings instead",
-    "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.285"
-  },
-  {
-    "version": "2.1.285",
-    "date": "2026-09-29",
-    "kind": "change",
-    "text": "Changed `/claude-api` so it can no longer be run from Remote Control clients",
-    "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.285"
-  },
-  {
-    "version": "2.1.285",
-    "date": "2026-09-29",
-    "kind": "default",
-    "text": "Changed `/config chrome=true` to direct you to the /config panel instead of enabling Claude in Chrome by default; `/config chrome=false` still turns it off when it was on",
-    "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.285"
-  },
-  {
-    "version": "2.1.285",
-    "date": "2026-09-29",
-    "kind": "change",
-    "text": "[Cloud sessions] Changed `MCP_DISCOVERY_CACHE=1`, when set in your cloud environment's variables rather than a settings file, to reuse your connectors' tool lists after a session restart; other MCP servers are no longer cached and connect at startup",
-    "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.285"
   }
 ]

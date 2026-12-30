@@ -915,26 +915,5 @@
     "kind": "default",
     "text": "[VSCode] Changed message timestamps to show by default (turn them off with the Claude Code: Show Message Timestamps setting)",
     "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.290"
-  },
-  {
-    "version": "2.1.287",
-    "date": "2026-10-01",
-    "kind": "default",
-    "text": "Changed Opus 4.7+ and Fable to use a 1M context window by default on Bedrock, Vertex, Foundry and the Claude apps gateway, with no `[1m]` suffix (`CLAUDE_CODE_DISABLE_1M_CONTEXT=1` keeps 200K)",
-    "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.287"
-  },
-  {
-    "version": "2.1.287",
-    "date": "2026-10-01",
-    "kind": "change",
-    "text": "Changed waiting permission prompts to show oldest first, so a new prompt no longer covers the one you're reading (prompts with a countdown still open on top)",
-    "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.287"
-  },
-  {
-    "version": "2.1.287",
-    "date": "2026-10-01",
-    "kind": "default",
-    "text": "[VSCode] Changed the Claude in Chrome \"Enabled by default\" switch to also connect the editor's own sessions, which still ask before browser actions",
-    "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.287"
   }
 ]

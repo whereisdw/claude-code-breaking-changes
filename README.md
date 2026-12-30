@@ -60,7 +60,7 @@ The skill checks your installed Claude Code version against `latest.json` and `c
 | [2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339) | 2026-12-07 | Self-hosted runner: Changed (breaking) `--trust-workspace false`: before you update, put the allow rules, folders (full paths), sandbox hosts and model that sessions need in the host's `settings.json` |
 | [2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339) | 2026-12-07 | Self-hosted runner: Changed (breaking) how config mounted read-only from a Kubernetes ConfigMap or Secret is read: review its settings, rules, hooks and `env` before you update |
 
-## Changed defaults, removals and other behavior changes, last 90 days (110)
+## Changed defaults, removals and other behavior changes, last 90 days (107)
 
 | Version | Date | Kind | Official note |
 | --- | --- | --- | --- |
@@ -171,9 +171,6 @@ The skill checks your installed Claude Code version against `latest.json` and `c
 | [2.1.290](https://github.com/anthropics/claude-code/releases/tag/v2.1.290) | 2026-10-05 | Change | Changed an in-process teammate's `agent_id` in Agent results to its agent ID (its `name@team` address stays in `teammate_id`); TeammateIdle hooks no longer fire from its subagents or forks |
 | [2.1.290](https://github.com/anthropics/claude-code/releases/tag/v2.1.290) | 2026-10-05 | Change | Changed `CLAUDE_CODE_DISABLE_ATTACHMENTS` so a repository's `.claude/settings.json` or `.claude/settings.local.json` can no longer set it; shell, user and managed settings still can |
 | [2.1.290](https://github.com/anthropics/claude-code/releases/tag/v2.1.290) | 2026-10-05 | Default | [VSCode] Changed message timestamps to show by default (turn them off with the Claude Code: Show Message Timestamps setting) |
-| [2.1.287](https://github.com/anthropics/claude-code/releases/tag/v2.1.287) | 2026-10-01 | Default | Changed Opus 4.7+ and Fable to use a 1M context window by default on Bedrock, Vertex, Foundry and the Claude apps gateway, with no `[1m]` suffix (`CLAUDE_CODE_DISABLE_1M_CONTEXT=1` keeps 200K) |
-| [2.1.287](https://github.com/anthropics/claude-code/releases/tag/v2.1.287) | 2026-10-01 | Change | Changed waiting permission prompts to show oldest first, so a new prompt no longer covers the one you're reading (prompts with a countdown still open on top) |
-| [2.1.287](https://github.com/anthropics/claude-code/releases/tag/v2.1.287) | 2026-10-01 | Default | [VSCode] Changed the Claude in Chrome "Enabled by default" switch to also connect the editor's own sessions, which still ask before browser actions |
 
 ---
 

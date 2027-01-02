@@ -12,6 +12,10 @@ Machine-readable data: [changes.json](./changes.json), [latest.json](./latest.js
 
 More references: [AI coding tools hub](https://lidnight.app/en/intel/coding/?utm_source=github&utm_medium=readme), [CLAUDE_CONFIG_DIR profile guide](https://lidnight.app/en/intel/claude-config-dir.html?utm_source=github&utm_medium=readme), [AI coding CLI limits & default models](https://lidnight.app/en/intel/ai-coding-cli-limits.html?utm_source=github&utm_medium=readme), [Full AI index (llms-full.txt)](https://lidnight.app/intel/llms-full.txt)
 
+Other CLI breaking-change guides: [Codex CLI](https://lidnight.app/en/intel/codex-cli.html?utm_source=github&utm_medium=readme), [Gemini CLI](https://lidnight.app/en/intel/gemini-cli.html?utm_source=github&utm_medium=readme), [GitHub Copilot CLI](https://lidnight.app/en/intel/copilot-cli.html?utm_source=github&utm_medium=readme), [OpenCode](https://lidnight.app/en/intel/opencode.html?utm_source=github&utm_medium=readme)
+
+Track Claude Code usage and limits from the macOS menu bar with [Lidnight](https://lidnight.app/intel/go-lidnight/claude-code.html?from=ai-intel&utm_source=github&utm_medium=readme) (our app; free tier, optional one-time Pro).
+
 ## Check your own version
 
 Install as a Claude Code plugin:

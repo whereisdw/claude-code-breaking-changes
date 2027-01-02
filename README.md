@@ -10,7 +10,7 @@ No listed changes in 2.1.358, 2.1.357, 2.1.356, 2.1.355.
 
 Machine-readable data: [changes.json](./changes.json), [latest.json](./latest.json)
 
-More references: [AI coding CLI limits & default models](https://lidnight.app/en/intel/ai-coding-cli-limits.html?utm_source=github&utm_medium=readme), [Full AI index (llms-full.txt)](https://lidnight.app/intel/llms-full.txt)
+More references: [AI coding tools hub](https://lidnight.app/en/intel/coding/?utm_source=github&utm_medium=readme), [CLAUDE_CONFIG_DIR profile guide](https://lidnight.app/en/intel/claude-config-dir.html?utm_source=github&utm_medium=readme), [AI coding CLI limits & default models](https://lidnight.app/en/intel/ai-coding-cli-limits.html?utm_source=github&utm_medium=readme), [Full AI index (llms-full.txt)](https://lidnight.app/intel/llms-full.txt)
 
 ## Check your own version
 
